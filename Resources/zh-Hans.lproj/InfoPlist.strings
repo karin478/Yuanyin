@@ -1,0 +1,2 @@
+"CFBundleDisplayName" = "原音";
+"NSAudioCaptureUsageDescription" = "原音在通话期间实时转发本机其他应用的声音。不会打开麦克风、保存录音或上传声音。";

@@ -1,0 +1,8 @@
+Yuanyin.app/Contents/Info.plist
+Yuanyin.app/Contents/MacOS/Yuanyin
+Yuanyin.app/Contents/Resources/AppIcon.icns
+Yuanyin.app/Contents/Resources/LICENSE
+Yuanyin.app/Contents/Resources/en.lproj/InfoPlist.strings
+Yuanyin.app/Contents/Resources/zh-Hans.lproj/InfoPlist.strings
+Yuanyin.app/Contents/Resources/zh-Hans.lproj/Localizable.strings
+Yuanyin.app/Contents/_CodeSignature/CodeResources

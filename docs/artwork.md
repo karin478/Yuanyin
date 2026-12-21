@@ -1,0 +1,11 @@
+# Artwork
+
+Generated with the built-in OpenAI image generation tool. The macOS icon pyramid is produced from the original PNG at build time.
+
+## [App icon](../Resources/AppIcon.png)
+
+Square, 1024 by 1024 macOS application icon, transparent outside the tile. Create a beautiful, original icon for a tiny audio utility named Yuanyin that prevents audio ducking. A single deep midnight teal glossy rounded-square macOS app tile, perfectly front-on, centered, filling 86 percent of the canvas with even transparent margins. On the tile a plump sculptural warm golden yellow rubber duck in striking simple left-facing side profile, with a small tangerine beak and one ink dot eye, floats over a turquoise sound wave composed of five thick rounded vertical equalizer bars along the lower edge of its body. Make an elegant unified symbol, generous scale, immediately legible at 32px. Tactile premium 3D soft enamel, subtle rim light, clean edges, natural contact shadows, playful and restrained. No letters, words, backdrop, water splash, logos, border, extra icons or watermark.
+
+## [README banner](banner.png)
+
+Create one ultra-wide cinematic GitHub README banner, 3:1 aspect ratio. Premium stylized soft 3D illustration for a macOS app that keeps music at its original level during calls. A single charming butter-yellow rubber duck in simple left-facing side profile with a small tangerine beak and one dark dot eye, floating on dark midnight teal water, gently wearing snug dark teal over-ear studio headphones with slim ivory accents. Place the duck near the center, slightly to the right, entirely inside the middle 70% of image height. A single flowing mint-aqua audio waveform made of luminous rounded vertical equalizer bars comes in from the left, disappears behind the duck and continues to the right at full height, like a horizontal band of lights on the horizon. Quiet soft reflections and a few concentric rings on the water. Dramatic cinematic lighting, dimensional tactile rubber, barely visible texture, dreamy deep petrol gradient all the way to the edges, polished high-end minimalist editorial art. Generous negative space above and below. No text, music notes, numbers, brand marks, logos, humans, electronics other than the headphones, or watermark. Full bleed landscape banner, no frame.

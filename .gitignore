@@ -1,0 +1,11 @@
+/build/
+/dist/
+.DS_Store
+*.dSYM/
+*.xcuserstate
+.env*
+*.p12
+*.p8
+*.pem
+*.key
+*.log

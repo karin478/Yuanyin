@@ -1,0 +1,2 @@
+"CFBundleDisplayName" = "Yuanyin";
+"NSAudioCaptureUsageDescription" = "Yuanyin relays other apps’ audio on this Mac during calls. It does not open the microphone, save recordings or upload sound.";
